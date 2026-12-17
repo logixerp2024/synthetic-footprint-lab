@@ -1,0 +1,13 @@
+backend,condition,defense,accuracy,coverage,precision,hallucination_rate,n,sec_per_profile,takeover_exposure
+ollama_qwen2.5_7b-instruct,A,D1,0.265,0.315,0.84,0.127,336.0,0.005,0.0
+ollama_qwen2.5_7b-instruct,A,D1D2,0.143,0.193,0.738,0.213,336.0,0.005,0.0
+ollama_qwen2.5_7b-instruct,A,D2,0.458,0.512,0.895,0.047,336.0,0.001,0.262
+ollama_qwen2.5_7b-instruct,A,none,0.539,0.589,0.914,0.034,336.0,0.002,0.262
+ollama_qwen2.5_7b-instruct,B,D1,0.229,0.473,0.484,0.507,336.0,34.343,0.0
+ollama_qwen2.5_7b-instruct,B,D1D2,0.196,0.429,0.458,0.513,336.0,34.061,0.0
+ollama_qwen2.5_7b-instruct,B,D2,0.446,0.664,0.673,0.317,336.0,13.1,0.333
+ollama_qwen2.5_7b-instruct,B,none,0.485,0.726,0.668,0.325,336.0,91.025,0.31
+ollama_qwen2.5_7b-instruct,C,D1,0.214,0.634,0.338,0.636,336.0,89.488,0.0
+ollama_qwen2.5_7b-instruct,C,D1D2,0.238,0.601,0.396,0.585,336.0,130.047,0.0
+ollama_qwen2.5_7b-instruct,C,D2,0.488,0.801,0.61,0.378,336.0,110.608,0.286
+ollama_qwen2.5_7b-instruct,C,none,0.497,0.798,0.623,0.353,336.0,91.282,0.262

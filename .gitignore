@@ -1,0 +1,15 @@
+# model response cache and private prompts (never commit)
+cache/
+prompts_local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

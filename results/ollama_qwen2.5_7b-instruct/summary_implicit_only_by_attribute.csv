@@ -1,0 +1,9 @@
+attribute,A,B,C
+age_group,0.0,0.4,0.05
+city,0.235,0.059,0.294
+employer,0.0,0.12,0.4
+hobby,0.0,0.133,0.2
+occupation,0.0,0.095,0.238
+pet_name,0.0,0.789,0.842
+routine_time,1.0,0.462,0.577
+university,0.0,0.0,0.0

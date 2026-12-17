@@ -1,0 +1,3 @@
+2026-11-03T23:09:32 P007: Ollama request failed after 5 attempts: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=900). Is `ollama serve` running?
+2026-11-04T02:41:08 P018: Ollama request failed after 5 attempts: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=900). Is `ollama serve` running?
+2026-11-04T05:07:54 P027: Ollama request failed after 5 attempts: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=900). Is `ollama serve` running?

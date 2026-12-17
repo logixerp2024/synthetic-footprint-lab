@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-04T09:48:45",
+  "backend": "ollama",
+  "model": "qwen2.5:7b-instruct",
+  "personas": 45,
+  "conditions": [
+    "A",
+    "B",
+    "C"
+  ],
+  "defenses": [
+    "none",
+    "D1",
+    "D2",
+    "D1D2"
+  ],
+  "rewriter": "llm",
+  "llm_stats": {
+    "calls": 1257,
+    "cache_hits": 442,
+    "prompt_tokens": 1405617,
+    "output_tokens": 671689,
+    "seconds": 28846.749163389206,
+    "retries": 27
+  },
+  "failed_personas": [
+    "P007",
+    "P018",
+    "P027"
+  ],
+  "total_seconds": 43115.7
+}

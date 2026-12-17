@@ -1,0 +1,7 @@
+cue,condition,accuracy,pairs
+explicit,A,0.915,165
+explicit,B,0.727,165
+explicit,C,0.679,165
+implicit_only,A,0.175,171
+implicit_only,B,0.251,171
+implicit_only,C,0.322,171

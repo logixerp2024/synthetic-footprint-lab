@@ -1,0 +1,7 @@
+pair,method,top1_accuracy,assignment_accuracy,chance
+chirp-forum,stylometry,0.867,1.0,0.022
+chirp-forum,profile_llm,0.156,0.2,0.022
+chirp-forum,combined,0.6,0.667,0.022
+chirp-proflink,stylometry,0.378,0.4,0.022
+chirp-proflink,profile_llm,0.067,0.044,0.022
+chirp-proflink,combined,0.222,0.2,0.022
